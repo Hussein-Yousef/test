@@ -1,0 +1,747 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "f89a5b5e-b683-4b18-9b5a-5b999a2218d8")
+	(paper "A4")
+	(lib_symbols)
+	(wire
+		(pts
+			(xy 130.81 140.97) (xy 130.81 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0590f61c-7d4a-454a-8bb9-044d933d0b50")
+	)
+	(wire
+		(pts
+			(xy 153.67 54.61) (xy 153.67 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "159fa304-aec8-4e3f-8bd7-e16f5c83e875")
+	)
+	(wire
+		(pts
+			(xy 113.03 90.17) (xy 113.03 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "160af9b8-aa99-4743-af01-ca63db7fdb10")
+	)
+	(wire
+		(pts
+			(xy 109.22 86.36) (xy 82.55 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "32c06c7f-66e7-4573-8ae5-6b17123241d3")
+	)
+	(wire
+		(pts
+			(xy 82.55 90.17) (xy 113.03 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "332a788a-b01a-45b8-9fdb-f9fc80f805d3")
+	)
+	(wire
+		(pts
+			(xy 153.67 86.36) (xy 200.66 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "33dda2fa-dfb3-445b-96f4-2e7397a70a2d")
+	)
+	(wire
+		(pts
+			(xy 125.73 100.33) (xy 125.73 140.97)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3451f850-ea7c-4a08-b55f-2e5ffffb79c1")
+	)
+	(wire
+		(pts
+			(xy 177.8 54.61) (xy 177.8 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3b9a14ca-cd0d-4726-91aa-70f35ffc8621")
+	)
+	(wire
+		(pts
+			(xy 82.55 119.38) (xy 101.6 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5b572f88-37f7-4d8b-929f-e8fdbdca8b7d")
+	)
+	(wire
+		(pts
+			(xy 200.66 83.82) (xy 160.02 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "69f0cb2f-4779-4f85-8fa2-42bcfe7099d9")
+	)
+	(wire
+		(pts
+			(xy 135.89 54.61) (xy 135.89 140.97)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8a498eec-90b3-47c0-957c-25a2d4b5cd72")
+	)
+	(wire
+		(pts
+			(xy 82.55 100.33) (xy 125.73 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8de4d293-03c5-413e-83a6-d5b4e42fba0a")
+	)
+	(wire
+		(pts
+			(xy 165.1 80.01) (xy 165.1 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "958c8833-1021-45d3-9783-9953b732c448")
+	)
+	(wire
+		(pts
+			(xy 200.66 80.01) (xy 165.1 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "96d30a8c-7f4d-4359-992d-d1b38ab76a2d")
+	)
+	(wire
+		(pts
+			(xy 180.34 64.77) (xy 180.34 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9dbf4a96-3d74-4f06-b2e8-f70bb8bebf88")
+	)
+	(wire
+		(pts
+			(xy 121.92 140.97) (xy 121.92 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9f7d873d-9942-4128-92b8-20924dd8d3dd")
+	)
+	(wire
+		(pts
+			(xy 82.55 82.55) (xy 105.41 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ad127393-e42f-4cd5-905b-03a7b6c9bebd")
+	)
+	(wire
+		(pts
+			(xy 160.02 83.82) (xy 160.02 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c69e08c5-969d-4f3f-9ea5-bc6be68520e9")
+	)
+	(wire
+		(pts
+			(xy 82.55 93.98) (xy 130.81 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c79bab03-689a-4bcf-8567-7bfa523a73c3")
+	)
+	(wire
+		(pts
+			(xy 167.64 77.47) (xy 167.64 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c89e9872-0595-44dc-8079-e61c12d7f0a8")
+	)
+	(wire
+		(pts
+			(xy 109.22 54.61) (xy 109.22 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ccb99798-f4bd-487e-9703-ea33ffec932e")
+	)
+	(wire
+		(pts
+			(xy 200.66 77.47) (xy 167.64 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cefa0049-5bd8-441d-82ea-a2b40ab75441")
+	)
+	(wire
+		(pts
+			(xy 121.92 105.41) (xy 82.55 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d750265b-69cb-4d90-95bc-f207b5648ad8")
+	)
+	(wire
+		(pts
+			(xy 200.66 64.77) (xy 180.34 64.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d7c9ffb3-d433-44d6-a457-9761eb1828ee")
+	)
+	(wire
+		(pts
+			(xy 101.6 140.97) (xy 101.6 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f114eb7f-0c5a-4760-ab8d-9fcaf2bc5591")
+	)
+	(wire
+		(pts
+			(xy 200.66 69.85) (xy 177.8 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f32b70d2-6988-4f26-901b-c02d3dbe556b")
+	)
+	(wire
+		(pts
+			(xy 105.41 54.61) (xy 105.41 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ff2f4d18-947a-4430-98da-1a45fa22748d")
+	)
+	(sheet
+		(at 95.885 26.67)
+		(size 93.345 27.94)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "28070379-7b47-4040-9e65-1fc4b32f4ddd")
+		(property "Sheetname" "Comparators"
+			(at 95.1734 54.61 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "comparators.kicad_sch"
+			(at 189.8146 54.61 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "END_REF" input
+			(at 153.67 54.61 270)
+			(uuid "8b90f3d9-505e-4150-95b1-ce739ea0accd")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "LP_HIGH_REF" input
+			(at 160.02 54.61 270)
+			(uuid "ebcee2e6-4f89-4efa-bd4d-bae2ca5ec45b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "LP_SENSOR" input
+			(at 105.41 54.61 270)
+			(uuid "da3ac3ee-cb2c-4b5e-b48b-11e69686cdaa")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "Pressure_HIGH_REF" input
+			(at 165.1 54.61 270)
+			(uuid "50383cd6-a1ff-4b35-9af7-ec4ccf8747d5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "Pressure_LOW_REF" input
+			(at 167.64 54.61 270)
+			(uuid "546573ff-0ee9-4ed3-aa84-65c2c5e2c27a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "Tank_Pressure_Sensor" input
+			(at 109.22 54.61 270)
+			(uuid "04537332-9b60-453b-a4bb-77edbb47207c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "Tank_Temperature_Sensor" input
+			(at 113.03 54.61 270)
+			(uuid "ef630daa-77dc-47bd-bc9c-3f438b0c6a52")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "TEMP_HIGH_REF" input
+			(at 177.8 54.61 270)
+			(uuid "91348183-f73d-42b4-84c0-324be81a94f1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "TEMP_LOW_REF" input
+			(at 180.34 54.61 270)
+			(uuid "1c0c4b20-0f52-4f6e-af4d-160449fdb7c0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "COMPARATOR_OUT" output
+			(at 135.89 54.61 270)
+			(uuid "58168e4e-0002-4d00-8ade-8b936dae82eb")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "H2SMD_FT27H"
+				(path "/f89a5b5e-b683-4b18-9b5a-5b999a2218d8"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 32.385 77.47)
+		(size 50.165 48.26)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "909d06b3-37b1-4201-8b89-0bf8225370bf")
+		(property "Sheetname" "Sensorik&PWR"
+			(at 32.004 76.073 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "SensorikConn.kicad_sch"
+			(at 33.274 127.254 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "LP_Pressure_Sensor" input
+			(at 82.55 82.55 0)
+			(uuid "f2d4c73b-5d1b-4be4-81f2-6451d30bb0f5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SDC_IN" input
+			(at 82.55 105.41 0)
+			(uuid "9593e4fc-76ec-413d-a395-6478d277357d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SDC_OUT" input
+			(at 82.55 100.33 0)
+			(uuid "c25c61a5-131d-4eeb-8bad-171dbf07bee5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "Tank_Pressure_Sensor" input
+			(at 82.55 86.36 0)
+			(uuid "19027ec7-16f8-4628-ba7d-2ba0e387f7a5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "Tank_Temperature_Sensor" input
+			(at 82.55 90.17 0)
+			(uuid "56ba522c-45df-4379-af7e-3c8a0bf5cb37")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "Button_In" input
+			(at 82.55 93.98 0)
+			(uuid "9e56ea65-fa6e-4bd0-8ab2-23a02c393e4f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "LED_ERROR+" input
+			(at 82.55 119.38 0)
+			(uuid "b1c569d2-9a16-414f-a6c9-7727de8fc9ab")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "H2SMD_FT27H"
+				(path "/f89a5b5e-b683-4b18-9b5a-5b999a2218d8"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 98.425 140.97)
+		(size 52.705 25.4)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "c57cadbb-55ac-420a-9d4d-d7971cb87db7")
+		(property "Sheetname" "SDC"
+			(at 97.7134 166.37 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "sdc.kicad_sch"
+			(at 151.7146 166.37 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "ComparatorSignal" input
+			(at 135.89 140.97 90)
+			(uuid "75adb933-0d0c-4672-8d8f-f2953e7878da")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "ERROR_LED+" input
+			(at 101.6 140.97 90)
+			(uuid "7f600f36-b660-4a56-8bb3-84feb35165fd")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "RST_Button" input
+			(at 130.81 140.97 90)
+			(uuid "66584c09-2066-46ff-a45e-f82367bf3392")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SDC_In" input
+			(at 121.92 140.97 90)
+			(uuid "bdb072d9-f441-428d-b91e-0da7432eaf2d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SDC_Out" input
+			(at 125.73 140.97 90)
+			(uuid "ce1e0fee-66f1-4365-adef-2afa4ff2a303")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "H2SMD_FT27H"
+				(path "/f89a5b5e-b683-4b18-9b5a-5b999a2218d8"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 200.66 60.96)
+		(size 74.295 41.275)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "e552dd52-9dbf-483d-b2ce-616480a2d1b0")
+		(property "Sheetname" "Reference_Voltages"
+			(at 200.66 60.2484 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Reference_Voltages.kicad_sch"
+			(at 200.66 102.8196 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "LP_pressure_high_ref" input
+			(at 200.66 83.82 180)
+			(uuid "c55a3018-9f26-4113-8c40-fb77d638866d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "end_ref" input
+			(at 200.66 86.36 180)
+			(uuid "ae04c429-e072-4863-a075-84c1240bc0a7")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "pressure_low_ref" input
+			(at 200.66 77.47 180)
+			(uuid "f9f80bb8-d59a-4ded-8c93-74fec8b7d97f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "temperature_high_ref" input
+			(at 200.66 69.85 180)
+			(uuid "b9da1952-9757-40a6-934e-1a92486ca5b5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "temperature_low_ref" input
+			(at 200.66 64.77 180)
+			(uuid "4b0e3c0b-46db-4c18-9119-5b5fcecb2093")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "pressure_high_ref" output
+			(at 200.66 80.01 180)
+			(uuid "0ea15812-aced-45e9-a6dd-3bdc4ff22ede")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "H2SMD_FT27H"
+				(path "/f89a5b5e-b683-4b18-9b5a-5b999a2218d8"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)

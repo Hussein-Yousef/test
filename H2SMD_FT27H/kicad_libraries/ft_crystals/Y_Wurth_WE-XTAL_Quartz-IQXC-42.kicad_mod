@@ -1,0 +1,199 @@
+(footprint "Y_Wurth_WE-XTAL_Quartz-IQXC-42"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "Quartz Crystal, body 1.6x2x0.5mm, https://www.we-online.com/en/components/products/WE-XTAL#/articles/IQXC-42")
+	(tags "SMT")
+	(property "Reference" "REF**"
+		(at 0 -2.33 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "cf640b9f-f18a-4f7c-a0cc-dd375e524794")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Y_Wurth_WE-XTAL_Quartz-IQXC-42"
+		(at 0 2.33 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "3eeb9034-cb53-4bbb-8fe8-3efbf06c9cc2")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "1134159a-1418-431f-a7a5-8cb3536775e2")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "2d9c1e69-8117-46d1-b296-0d4205c2a93c")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_line
+		(start -0.8 1.34)
+		(end 0.8 1.34)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "1c247e66-bc72-480d-a624-015414bae571")
+	)
+	(fp_line
+		(start 0 -1.34)
+		(end 0.8 -1.34)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "ce901c75-2989-4018-96dc-aa2cca968664")
+	)
+	(fp_rect
+		(start -1.13 -1.33)
+		(end 1.13 1.33)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "fa509e13-ec26-48f9-b572-5a2f58554253")
+	)
+	(fp_line
+		(start -0.8 -0.6)
+		(end -0.8 1)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "084564b8-5a1c-4c6a-beaf-cc0e69ca9950")
+	)
+	(fp_line
+		(start -0.8 1)
+		(end 0.8 1)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "5e0edf01-b52f-4c9b-89b8-9c8afc9f22a7")
+	)
+	(fp_line
+		(start -0.4 -1)
+		(end -0.8 -0.6)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "6f6d17d1-462f-4717-9426-b7d69a4607f3")
+	)
+	(fp_line
+		(start 0.8 -1)
+		(end -0.4 -1)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "30a333f5-18dc-4c38-8fa3-890df3fe2ca8")
+	)
+	(fp_line
+		(start 0.8 1)
+		(end 0.8 -1)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "7c78f881-86c2-4f4b-bebc-b32265a8ac7a")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "f95fd021-df98-4816-b059-f610049e7ee3")
+		(effects
+			(font
+				(size 0.5 0.5)
+				(thickness 0.075)
+			)
+		)
+	)
+	(pad "1" smd roundrect
+		(at -0.49 -0.64)
+		(size 0.78 0.88)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0)
+		(chamfer_ratio 0.2)
+		(chamfer bottom_right)
+		(uuid "ac78e074-200f-4034-89c6-a4a4cf388c7a")
+	)
+	(pad "2" smd roundrect
+		(at -0.49 0.64)
+		(size 0.78 0.88)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0)
+		(chamfer_ratio 0.2)
+		(chamfer top_right)
+		(uuid "2beb0868-10bd-433a-b0a4-9ba35b72904c")
+	)
+	(pad "3" smd roundrect
+		(at 0.49 0.64)
+		(size 0.78 0.88)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0)
+		(chamfer_ratio 0.2)
+		(chamfer top_left)
+		(uuid "1127a22f-eef5-4ff5-8a38-aaf5cea377fc")
+	)
+	(pad "4" smd roundrect
+		(at 0.49 -0.64)
+		(size 0.78 0.88)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0)
+		(chamfer_ratio 0.2)
+		(chamfer bottom_left)
+		(uuid "e7d449f7-64a3-471b-8763-1b5f6f536df1")
+	)
+	(embedded_fonts no)
+	(model "Y_Wurth_WE-XTAL_Quartz-IQXC-42.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -0 -0 -90)
+		)
+	)
+)
